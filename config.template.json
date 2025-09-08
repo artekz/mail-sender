@@ -1,0 +1,17 @@
+{
+  "smtp": {
+    "host": "smtp.gmail.com",
+    "port": 587,
+    "username": "YOUR_EMAIL@gmail.com",
+    "password": "YOUR_APP_PASSWORD"
+  },
+  "year": "2025",
+  "emails": [
+    {
+      "to": ["recipient@example.com"],
+      "subject": "{{.Month}} {{.Year}} - Test Email",
+      "content": "To jest testowy email z aplikacji Go dla {{.Month}} {{.Year}}.",
+      "content_type": "text/plain"
+    }
+  ]
+}
